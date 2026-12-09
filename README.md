@@ -15,7 +15,7 @@
 
 - 🎓 Estudiando **Ingeniería en Sistemas Computacionales**.
 - 💼 Actualmente desempeñándome como **becario**.
-- 🛠️ Interesado en desarrollo de software, bases de datos, reportes, estructuras de datos y creación de videojuegos.
+- 🛠️ Interesado en desarrollo de software, bases de datos y creación de videojuegos.
 
 ---
 
