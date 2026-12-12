@@ -4,7 +4,6 @@
 
   **Estudiante de Ingeniería en Sistemas Computacionales · Becario · Desarrollador & Game Dev**
 
-  [![Email](https://img.shields.io/badge/Email-cesar8vs%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesar8vs@gmail.com)
   [![itch.io](https://img.shields.io/badge/itch.io-Zizur8%20Games-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://zizurs-games.itch.io/)
 
 </div>
