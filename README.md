@@ -15,7 +15,6 @@
 - 🎓 Estudiando **Ingeniería en Sistemas Computacionales**.
 - 💼 Actualmente desempeñándome como **becario**.
 - 🛠️ Interesado en desarrollo de software, bases de datos y creación de videojuegos.
-- 🍃 Conocimientos básicos de **MongoDB**, adquiridos en la universidad.
 
 ---
 
