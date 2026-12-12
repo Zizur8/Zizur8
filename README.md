@@ -15,6 +15,7 @@
 - 🎓 Estudiando **Ingeniería en Sistemas Computacionales**.
 - 💼 Actualmente desempeñándome como **becario**.
 - 🛠️ Interesado en desarrollo de software, bases de datos y creación de videojuegos.
+- 🍃 Conocimientos básicos de **MongoDB**, adquiridos en la universidad.
 
 ---
 
@@ -22,7 +23,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,cs,html,css,js,godot,docker&theme=dark" alt="Stack tecnológico" />
+    <img src="https://skillicons.dev/icons?i=java,cs,html,css,js,godot,docker,mongodb&theme=dark" alt="Stack tecnológico" />
   </a>
 </p>
 
