@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,cs,html,css,js,godot&theme=dark" alt="Stack tecnológico" />
+    <img src="https://skillicons.dev/icons?i=java,cs,html,css,js,godot,docker&theme=dark" alt="Stack tecnológico" />
   </a>
 </p>
 
